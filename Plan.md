@@ -10,7 +10,7 @@
 * Figure out will to develop a game
 
 # Schedule
-* 08/30(Sun) - 09/05(Sat) [Design]
-* 09/06(Sun) - 09/12(Sat) Develop the game 1st week
-* 09/13(Sun) - 09/19(Sat) Develop the game 2nd week
+* 08/30(Sun) - 09/05(Sat) Design
+* 09/06(Sun) - 09/12(Sat) Development 1st week
+* 09/13(Sun) - 09/19(Sat) Development 2nd week
 * 09/20(Sun) - 09/26(Sat) Test & Publish
