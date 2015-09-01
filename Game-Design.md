@@ -10,8 +10,14 @@ h3. Map
 h3. Actor
 
 * bump collision box
+* direction
+* speed
+
+h3. User Controller
 
 h2. Action
+
+h3. Move
 
 h3. Bump
 
