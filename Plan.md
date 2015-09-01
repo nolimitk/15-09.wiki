@@ -7,6 +7,7 @@
 
 # SubGoal
 * Figure out ability to develop a game
+ * How to use unreal4 engine
 * Figure out will to develop a game
 
 # Schedule
