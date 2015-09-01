@@ -1,24 +1,84 @@
-h1. Game Design
+# Game Concept
+* massive multiplayer online game
+* you can roam in the world
+* you can fight(bump) with other player
+* you can grow by eat other player
 
-h2. Game Object
+# Game Object
 
-h3. Map
+## World(Map)
 
+### Attributes
+* location( x, y )
 * width
 * height
 
-h3. Actor
+### Visual
+* flat square
+* white
 
+## Actor
+
+### Attributes
+* location( x, y )
+* size( radius )
 * bump collision box
 * direction
 * speed
 
-h3. User Controller
+### Constants
+* max radius
+* default direction
 
-h2. Action
+### Visual
+* flat circle
+* variety colors
+ * auto-generated color
+ * color_seed = [0-2](R, G, B)
+ * seed is a sequencial number which user has
+ * color = if( color_seed == 0 ) R(256/seed), G(256), B(256)
+ * color = if( color_seed == 1 ) R(256), G(256/seed), B(256)
+ * color = if( color_seed == 2 ) R(256), G(256), B(256/seed) 
 
-h3. Move
+## Battle
 
-h3. Bump
-
+### Attributes
 * bump time gap
+
+### Visual
+* no show
+
+# Controller
+
+## Keyboard
+
+* up, down, left, right
+ * Move action
+
+# Action
+
+## Move
+
+* change actor's direction
+
+### Condition
+* actor's location x must be larger than world location x
+* actor's location x must be smaller than world location x + width
+* actor's location y must be larger than world location y
+* actor's location y must be smaller than world location y + height
+
+## Bump
+
+* actor could bump with other actor
+
+### Condition
+
+* actor bump with other actor for bump time gap
+
+## Grow
+
+* actor grow when bump succeed
+
+### Condition
+
+* actor cannot grow larger than max radius
